@@ -4,7 +4,7 @@ def organize_folder():
     types = ['jpg', 'zip']
 
     base_path = os.path.expanduser('~')
-    path = os.path.join(base_path, 'Downloads')
+    path = os.path.join(base_path, 'Documentos')
     cwd = os.chdir(path)
 
     full_list = os.listdir(cwd)
